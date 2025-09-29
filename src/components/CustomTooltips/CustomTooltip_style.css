@@ -1,0 +1,17 @@
+.customTooltip {
+    width: auto;
+    height: auto;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+    font-size: 14pt;
+    background-color: rgba(215, 215, 215, 0.895);
+    padding: 10px;
+    border-radius: 10px;
+    color: #282C34;
+}
+
+.customTooltip_text {
+    margin: 0;
+}

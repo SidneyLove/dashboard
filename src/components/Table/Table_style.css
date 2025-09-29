@@ -1,0 +1,98 @@
+:root {
+  /* light theme tokens */
+  --background-primary-light: 44, 191, 170;
+  --accent-light: 37, 89, 88;
+
+  /* dark theme tokens */
+  --background-primary-dark: 25, 48, 66;
+  --accent-dark: 90, 182, 204;
+}
+
+/* map tokens to proper theme */
+[data-theme='light'] {
+  --background-primary: var(--background-primary-light);
+  --accent: var(--accent-light);
+}
+
+[data-theme='dark'] {
+  --background-primary: var(--background-primary-dark);
+  --accent: var(--accent-dark);
+}
+
+.table_container {
+    width: 90vw;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    flex-direction: column;
+    margin-top: 5vh;
+}
+
+.tableFind {
+    width: 50%;
+    min-height: 4vh;
+    margin-bottom: 15px;
+    font-size: 3vh;
+    padding-left: 5px;
+    background-color: #ffffff;
+}
+
+.table {
+    width: 100%;
+    min-height: 70%;
+}
+
+.tableCheckbox {
+    width: 20px;
+    height: 20px;
+    background-color: #ffffff;
+    border: 3px solid rgb(200, 200, 200);
+    color: #282C34;
+    appearance: none;
+    cursor: pointer;
+}
+
+.tableCheckbox:checked {
+    background-color: #282C34;
+    transition: ease-in-out 0.2s;
+}
+
+.buttons_container {
+    margin-top: 15px;
+}
+
+.tableButton {
+    width: 25vw;
+    min-height: 4vh;
+    background-color: #ffffff;
+    color: #282C34;
+    font-size: 18px;
+}
+
+.tableButton:hover {
+    background-color: rgb(215, 251, 207);
+    transition: ease-in-out 0.2s;
+    cursor: pointer;
+}
+
+.tableButton:disabled {
+    background-color: rgba(221, 221, 221, 0.57);
+    cursor: default;
+}
+
+.selectedInfo {
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    flex-direction: column;
+    margin-top: 30px;
+}
+
+.selectedInfo_text {
+    width: 100%;
+    margin: 0;
+    text-align: start;
+}
